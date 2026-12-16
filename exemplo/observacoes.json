@@ -1,0 +1,8 @@
+{
+  "observacoes": [
+    {"especie": "coruja-buraqueira", "grupo": "ave", "horario": "18:40", "comportamento": "alerta", "distancia_m": 30, "duracao_min": 12},
+    {"especie": "capivara", "grupo": "mamífero", "horario": "18:55", "comportamento": "alimentação", "distancia_m": 60, "duracao_min": 20},
+    {"especie": "sapo-cururu", "grupo": "anfíbio", "horario": "19:35", "comportamento": "vocalização", "distancia_m": 6, "duracao_min": 15},
+    {"especie": "vaga-lume", "grupo": "inseto", "horario": "20:20", "comportamento": "corte", "distancia_m": 3, "duracao_min": 10}
+  ]
+}
